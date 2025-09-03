@@ -1,3 +1,3 @@
 # Desafio-3-LLM
 
-Crie um programa que deverá somar dois numeros digitados pelo usuario. Lembrando que é para somar os dois valores, sem fazer qualquer tipo de concatenação
+Preciso de ajuda para criar um programa que faz a soma de dois valores que foram de input de um usuario, o meu programa está concatenando mas era para somar os dois valores
